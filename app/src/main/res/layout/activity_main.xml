@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#ECE5D8">
+
+    <LinearLayout
+        android:padding="12dp"
+        android:background="#F5E6CC"
+        android:elevation="6dp"
+        android:layout_marginBottom="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="🎮 TIC TAC TOE"
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:textColor="#5D4037"/>
+
+            <Button
+                android:id="@+id/btnTheme"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/button_bg"
+                android:drawableTop="@drawable/ic_dark_mode"
+                android:text=""
+                android:padding="10dp"/>
+        </LinearLayout>
+
+        <!-- Score -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <TextView
+                android:id="@+id/txtXScore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="X : 0"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtDraw"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Draw : 0"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/txtOScore"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="O : 0"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtTurn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player X Turn"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="#5D4037"
+            android:padding="8dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Board -->
+
+        <FrameLayout
+            android:layout_width="320dp"
+            android:layout_height="320dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="35dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/board"
+                android:scaleType="fitXY"/>
+
+            <GridLayout
+                android:id="@+id/grid"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_gravity="center"
+                android:columnCount="3"
+                android:rowCount="3">
+
+                <ImageView
+                    android:id="@+id/cell0"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell1"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell2"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell3"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell4"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell5"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell6"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell7"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+                <ImageView
+                    android:id="@+id/cell8"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:padding="15dp"
+                    android:scaleType="centerInside"
+                    android:background="@android:color/transparent"/>
+
+            </GridLayout>
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnRestart"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="🔄 Restart"
+                android:textAllCaps="false"
+                android:background="@drawable/button_bg"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"/>
+
+            <Space
+                android:layout_width="12dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnHome"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="🏠 Home"
+                android:textAllCaps="false"
+                android:background="@drawable/button_bg"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
